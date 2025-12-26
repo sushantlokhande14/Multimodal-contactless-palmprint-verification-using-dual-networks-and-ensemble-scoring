@@ -1,0 +1,25 @@
+# Data
+data/
+datasets/
+
+# Model weights / checkpoints
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Outputs
+results/
+logs/
+runs/
+
+# Python junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
